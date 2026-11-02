@@ -1,0 +1,33 @@
+{ to be removed }
+loadNextFile()
+finalizePreview()
+read_file
+previewLoadQueue
+previewLoadIndex
+setTimeout recursion
+
+
+
+
+
+
+
+
+    <button id="export-md" class="px-2 py-1 text-xs bg-blue-600 text-white rounded">Markdown</button>
+    <button id="export-js" class="px-2 py-1 text-xs bg-green-600 text-white rounded">JavaScript</button>
+    <button id="export-txt" class="px-2 py-1 text-xs bg-gray-700 text-white rounded">Text</button>
+    <button id="clear-all" class="px-2 py-1 text-xs bg-red-600 text-white rounded">Clear All</button>
+    panel.innerHTML = `
+  <h3 class="font-bold text-slate-800 mb-2">Selected Code Tree</h3>
+  <div id="code-tree-content" class="flex-1 overflow-auto bg-slate-100 p-3 rounded shadow-sm ">
+    <p class="text-slate-500 italic">Select files using checkboxes in the tree.</p>
+  </div>
+  <div class="mt-2 flex gap-2 flex-wrap">
+  </div>
+`;
+
+
+  // Attach export handlers
+  panel.querySelector('#export-md').addEventListener('click', () => exportAs('md'));
+  panel.querySelector('#export-js').addEventListener('click', () => exportAs('js'));
+  panel.querySelector('#export-txt').addEventListener('click', () => exportAs('txt'));
